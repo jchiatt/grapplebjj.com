@@ -17,6 +17,13 @@ const nextConfig = {
         destination: "/join",
         permanent: false,
       },
+      // gjj.link short links and printed posters still use the old
+      // /signup/v/<id> address; they are for newcomers, so send them to the trial.
+      {
+        source: "/signup/:path+",
+        destination: "/trial",
+        permanent: false,
+      },
     ];
   },
 };
